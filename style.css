@@ -1,0 +1,121 @@
+
+/* aqui estilizaremos a tag body. Cor de fundo branco, familia de fontes e altura da linha*/
+
+body{
+    background-color: rgb(245, 245, 245);
+    font-family: 'Times New Roman', Times, serif;
+    line-height: 1.6;
+
+}
+.container{
+    margin: 0 auto;
+    width: 960px;
+}
+/*aqui estilizaremos a tag body. Cor de fundo verde*/
+.header{
+    background-color: #006400;
+
+}
+.header h4 {
+    color: #ffffff;
+    margin-left: 20px;
+}
+
+/*aqui estilizamos o texto da tag a , dentro da tag h1  classe header. margem esqueerda de 20 px e sem o sublinhado do link */
+.header H1 a{
+    color: #ffffff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.header h3 { 
+    color: #ffffff;
+    margin-left: 20px;
+    text-decoration: none;
+
+}
+
+.header H1 a:hover{
+  
+    background-color: rgb(255, 255, 255);
+    color: black;
+    
+}
+.sidebar{
+    background-color: rgb(255, 255, 255);
+    border-top: 10px solid #006400;
+    float: left;
+    padding: 10px;
+    width: 200px;
+
+}
+
+.sidebar img{
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-bottom: 20px;
+    width: 150px;
+    height: 200px;
+
+}
+
+.sidebar h3{
+    font-size: 14px;
+    color: 006400;
+    margin-top: 20px;
+}
+
+.sidebar ol{
+    font-size: 12px;
+}
+
+.section{
+    background-color: #ffffff;
+    float: right;
+    width: 700px;
+}
+
+.header2{
+    background-color: #dcdcdc;
+}
+
+.header2 h2{
+    color: #006400;
+    margin-bottom: auto;
+    margin-top: auto;
+    margin-left: 10px;
+    padding: 5px;
+    font-size: 20px;
+    font-weight: normal;
+
+}
+
+.article{
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.article img{
+    border: 1px solid #00000000;
+    float: left;
+    margin: 10px 10px 0 0;
+    width: 200px;
+    height: 200px;
+}
+.article p{
+    color: black;
+     
+}
+
+article a {
+    color: #4682b4;
+    font-weight: bold;
+}
+
+.clear {
+    clear: both;
+    font-size: 12px;
+    color: #006400;
+    text-align: center;
+}
